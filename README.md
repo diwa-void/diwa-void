@@ -1,19 +1,12 @@
 <div align="center">
-
 <img src="banner.svg" width="100%" alt="Diwakar S" />
-
 <a href="https://github.com/diwa-void">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Data+Science+%7C+AI+%7C+ML+enthusiast;Passionate+about+Coding+%26+AI;Looking+for+internship+opportunities;Building+innovative+solutions" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Think+beyond+your+LIMITS" alt="Typing animation" />
 </a>
-
 <br/><br/>
-
 <br/>
-
 ## `Lets Connect`
-
 <div align="center">
-
 <table>
   <tr>
     <td align="center" width="110">
@@ -38,19 +31,13 @@
     </td>
   </tr>
 </table>
-
 <br/>
-
 ## `Technical Skills`
-
 <div align="center">
-
 <details open>
 <summary><b>💻 Languages</b></summary>
 <br/>
-  
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=dark" />
 </details>
-
 <br/>
 </div>
