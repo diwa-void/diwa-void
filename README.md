@@ -8,13 +8,6 @@
 
 <br/><br/>
 
-![Views](https://komarev.com/ghpvc/?username=diwa-void&label=Views&color=0e7490&style=flat-square)
-![Followers](https://img.shields.io/github/followers/diwa-void?label=Followers&color=4f46e5&style=flat-square)
-![Location](https://img.shields.io/badge/Sriperumbudur-IN-0f172a?style=flat-square&logo=googlemaps&logoColor=22d3ee)
-![Open to](https://img.shields.io/badge/Open%20to-Internships-16a34a?style=flat-square)
-
-</div>
-
 <br/>
 
 ## `Lets Connect`
