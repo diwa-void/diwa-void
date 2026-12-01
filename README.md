@@ -17,17 +17,7 @@
 
 <br/>
 
-## `~/stack`
-
-<details open>
-<summary><b>💻 Languages</b></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=dark" />
-</details>
-
-<br/>
-
-## `~/connect`
+## `Lets Connect`
 
 <div align="center">
 
@@ -57,7 +47,15 @@
 </table>
 
 <br/>
+## `Technical Skills`
 
+<details open>
+<summary><b>💻 Languages</b></summary>
+<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=dark" />
+</details>
+
+<br/>
 <sub>made with ☕ and code · DIWA &lt;3</sub>
 
 </div>
