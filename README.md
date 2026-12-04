@@ -2,11 +2,9 @@
 
 <img src="banner.svg" width="100%" alt="Diwakar S" />
 
-<a href="https://github.com/diwa-void">
-  <img src="https://readme-typing-svg.demolab.com?font=Tinos&weight=700&size=26&duration=2800&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&height=45&lines=Think+beyond+your+LIMITS" alt="Typing animation" />
-</a>
+<img src="tagline.svg" width="700" alt="Think beyond your LIMITS" />
 
-<h2 align="center"><code>Lets Connect</code></h2>
+<h2 align="center">Lets Connect</h2>
 
 <table>
   <tr>
@@ -30,10 +28,20 @@
         <img src="https://skillicons.dev/icons?i=instagram" height="48" /><br/>Instagram
       </a>
     </td>
+    <td align="center" width="110">
+      <a href="https://www.kaggle.com/diwacse">
+        <img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="48" /><br/>Kaggle
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://leetcode.com/u/diwa_og">
+        <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="48" /><br/>LeetCode
+      </a>
+    </td>
   </tr>
 </table>
 
-<h2 align="center"><code>Technical Skills</code></h2>
+<h2 align="center">Technical Skills</h2>
 
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,mysql&theme=dark" />
 
